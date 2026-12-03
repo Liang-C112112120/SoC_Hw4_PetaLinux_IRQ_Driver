@@ -1,0 +1,27 @@
+/include/ "system-conf.dtsi"
+/ {
+};
+
+&gem0 {
+	phy-handle = <&phy0>;
+	phy-mode = "rgmii-id";
+	status = "okay";
+
+	mdio {
+		#address-cells = <1>;
+		#size-cells = <0>;
+	
+		phy0: ethernet-phy@0 {
+			compatible = "marvell,88e1510", "marvell,88e1518";
+			device_type = "ethernet-phy";
+			reg = <0>;
+		};
+	};
+};
+
+&amba_pl {
+	button_debouncer_axi_ip@43c00000 {
+		interrupt-parent = <&intc>;
+		interrupts = <0 29 4>, <0 30 4>, <0 31 4>, <0 32 4>, <0 33 4>;
+	};
+};
