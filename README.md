@@ -1,4 +1,4 @@
-# EGO-XZ7 (ZYNQ-7020) PetaLinux 2018.3 建置與打包
+# EGO-XZ7 (ZYNQ-7020) PetaLinux 運行 Character Device Driver
 
 Demo影片：
 
