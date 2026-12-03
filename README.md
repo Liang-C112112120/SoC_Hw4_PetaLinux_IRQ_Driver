@@ -82,7 +82,7 @@ interrupts 宣告意義：
 
 ## 階段三：上機載入模組、按鍵測試與查看中斷計數
 ### 以下指令在 ZYNQ 板的 UART 視窗執行：
-### 1. 確認 Driver 是否有成功編譯為 Kernel Object 檔案：  
+### 1. 確認環境是否有 ego-led-cdev Kernel Object 檔案：  
 列出所有的 Kernel Object：  
 ```find /lib/modules/$(uname -r) -name "*.ko"```  
   
